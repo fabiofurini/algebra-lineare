@@ -291,7 +291,7 @@ title: "Norme"
 
     3. Disuguaglianza triangolare: \(\sqrt{11} \approx 3.317 \le \sqrt{5} + \sqrt{2} \approx 2.236 + 1.414 = 3.650\).
 
-        Disuguaglianza di Cauchy–Schwarz generalizzata: \({\boldsymbol p}' \, {\boldsymbol Q} \, {\boldsymbol w} = q_{12} = 2\), e
+        Disuguaglianza di Cauchy–Schwarz generalizzata: \({\boldsymbol p}' \, {\boldsymbol Q} \, {\boldsymbol w} = q_{1,2} = 2\), e
 
         $$
         |{\boldsymbol p}' \, {\boldsymbol Q} \, {\boldsymbol w}| = 2 \le \sqrt{5} \, \sqrt{2} = \sqrt{10} \approx 3.162

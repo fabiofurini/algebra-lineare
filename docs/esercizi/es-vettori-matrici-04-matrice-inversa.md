@@ -157,7 +157,7 @@ title: "Inversione di matrici"
 
 ??? soluzione "Soluzione"
 
-    Poiché \(a_{11}=0\), iniziamo con uno scambio di righe. Successivamente, scambiamo le righe 2 e 3 per ottenere un pivot uguale a \(1\) (ed evitare le frazioni):
+    Poiché \(a_{1,1}=0\), iniziamo con uno scambio di righe. Successivamente, scambiamo le righe 2 e 3 per ottenere un pivot uguale a \(1\) (ed evitare le frazioni):
 
     \begin{align*}
     &\left(
@@ -462,15 +462,15 @@ title: "Inversione di matrici"
     Sviluppo di Laplace lungo la prima riga: \(\det(\boldsymbol A) = 2\cdot(1-0) - 0 + 1\cdot(3-0) = 5\neq 0\). I cofattori \(C_{ij} = (-1)^{i+j}\det(\boldsymbol A_{ij})\) sono:
 
     \begin{align*}
-    C_{11} &= +\det\begin{pmatrix} 1 & 0\\ 3 & 1\end{pmatrix} = 1, &
-    C_{12} &= -\det\begin{pmatrix} 1 & 0\\ 0 & 1\end{pmatrix} = -1, &
-    C_{13} &= +\det\begin{pmatrix} 1 & 1\\ 0 & 3\end{pmatrix} = 3,\\[1ex]
-    C_{21} &= -\det\begin{pmatrix} 0 & 1\\ 3 & 1\end{pmatrix} = 3, &
-    C_{22} &= +\det\begin{pmatrix} 2 & 1\\ 0 & 1\end{pmatrix} = 2, &
-    C_{23} &= -\det\begin{pmatrix} 2 & 0\\ 0 & 3\end{pmatrix} = -6,\\[1ex]
-    C_{31} &= +\det\begin{pmatrix} 0 & 1\\ 1 & 0\end{pmatrix} = -1, &
-    C_{32} &= -\det\begin{pmatrix} 2 & 1\\ 1 & 0\end{pmatrix} = 1, &
-    C_{33} &= +\det\begin{pmatrix} 2 & 0\\ 1 & 1\end{pmatrix} = 2.
+    C_{1,1} &= +\det\begin{pmatrix} 1 & 0\\ 3 & 1\end{pmatrix} = 1, &
+    C_{1,2} &= -\det\begin{pmatrix} 1 & 0\\ 0 & 1\end{pmatrix} = -1, &
+    C_{1,3} &= +\det\begin{pmatrix} 1 & 1\\ 0 & 3\end{pmatrix} = 3,\\[1ex]
+    C_{2,1} &= -\det\begin{pmatrix} 0 & 1\\ 3 & 1\end{pmatrix} = 3, &
+    C_{2,2} &= +\det\begin{pmatrix} 2 & 1\\ 0 & 1\end{pmatrix} = 2, &
+    C_{2,3} &= -\det\begin{pmatrix} 2 & 0\\ 0 & 3\end{pmatrix} = -6,\\[1ex]
+    C_{3,1} &= +\det\begin{pmatrix} 0 & 1\\ 1 & 0\end{pmatrix} = -1, &
+    C_{3,2} &= -\det\begin{pmatrix} 2 & 1\\ 1 & 0\end{pmatrix} = 1, &
+    C_{3,3} &= +\det\begin{pmatrix} 2 & 0\\ 1 & 1\end{pmatrix} = 2.
     \end{align*}
 
     La matrice aggiunta è la trasposta della matrice dei cofattori:

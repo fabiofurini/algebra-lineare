@@ -651,7 +651,7 @@ title: "Operazioni sulle matrici"
     \end{pmatrix}.
     $$
 
-    Non possiamo usare \(a_{11} = 0\) come primo pivot. Dobbiamo scambiare la riga 1 con una riga che abbia un elemento non nullo nella prima colonna.
+    Non possiamo usare \(a_{1,1} = 0\) come primo pivot. Dobbiamo scambiare la riga 1 con una riga che abbia un elemento non nullo nella prima colonna.
 
     Scambiamo le righe 1 e 2 (cioè \(R_1 \leftrightarrow R_2\)):
 
@@ -663,7 +663,7 @@ title: "Operazioni sulle matrici"
     \end{pmatrix}.
     $$
 
-    Ora \(a_{11} = 1 \neq 0\) e possiamo procedere con l'eliminazione:
+    Ora \(a_{1,1} = 1 \neq 0\) e possiamo procedere con l'eliminazione:
 
     $$
     R_3 \leftarrow R_3 - 2R_1:
@@ -675,7 +675,7 @@ title: "Operazioni sulle matrici"
     \end{pmatrix}.
     $$
 
-    Usiamo ora \(a_{22} = 2\) come secondo pivot:
+    Usiamo ora \(a_{2,2} = 2\) come secondo pivot:
 
     $$
     R_3 \leftarrow R_3 - \frac{3}{2}R_2:
@@ -729,10 +729,10 @@ title: "Operazioni sulle matrici"
     <strong>Passo 1:</strong> troviamo l'elemento di valore assoluto massimo nella prima colonna.
 
     $$
-    |a_{11}| = 1, \quad |a_{21}| = 3, \quad |a_{31}| = 2.
+    |a_{1,1}| = 1, \quad |a_{2,1}| = 3, \quad |a_{3,1}| = 2.
     $$
 
-    Il massimo è \(|a_{21}| = 3\), quindi scambiamo le righe 1 e 2:
+    Il massimo è \(|a_{2,1}| = 3\), quindi scambiamo le righe 1 e 2:
 
     $$
     R_1 \leftrightarrow R_2:
@@ -744,7 +744,7 @@ title: "Operazioni sulle matrici"
     \end{pmatrix}.
     $$
 
-    Eliminiamo ora gli elementi sotto il pivot \(a_{11} = 3\):
+    Eliminiamo ora gli elementi sotto il pivot \(a_{1,1} = 3\):
 
     \begin{align*}
     &R_2 \leftarrow R_2 - \frac{1}{3}R_1:
@@ -783,7 +783,7 @@ title: "Operazioni sulle matrici"
     \end{pmatrix}.
     $$
 
-    Eliminiamo l'elemento sotto il pivot \(a_{22} = \frac{11}{3}\):
+    Eliminiamo l'elemento sotto il pivot \(a_{2,2} = \frac{11}{3}\):
 
     $$
     R_3 \leftarrow R_3 - \frac{7}{11}R_2:
@@ -813,7 +813,7 @@ title: "Operazioni sulle matrici"
 
     <strong>Senza pivoting parziale:</strong>
 
-    Usando \(a_{11} = \frac{1}{10000}\) come pivot:
+    Usando \(a_{1,1} = \frac{1}{10000}\) come pivot:
 
     $$
     R_2 \leftarrow R_2 - 10000\,R_1.
@@ -837,7 +837,7 @@ title: "Operazioni sulle matrici"
 
     <strong>Con pivoting parziale:</strong>
 
-    Poiché \(|a_{21}| = 1 > |a_{11}| = \frac{1}{10000}\), scambiamo le righe:
+    Poiché \(|a_{2,1}| = 1 > |a_{1,1}| = \frac{1}{10000}\), scambiamo le righe:
 
     $$
     R_1 \leftrightarrow R_2:
@@ -848,7 +848,7 @@ title: "Operazioni sulle matrici"
     \end{pmatrix}.
     $$
 
-    Eliminiamo ora usando \(a_{11} = 1\) come pivot:
+    Eliminiamo ora usando \(a_{1,1} = 1\) come pivot:
 
     $$
     R_2 \leftarrow R_2 - \frac{1}{10000}R_1:

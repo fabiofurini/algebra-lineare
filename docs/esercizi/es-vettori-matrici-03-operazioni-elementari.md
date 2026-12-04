@@ -296,7 +296,7 @@ title: "Operazioni sulle matrici"
 
 ??? soluzione "Soluzione"
 
-    Il primo pivot è \(a_{11} = 1\); eliminiamo gli elementi sotto di esso, poi cerchiamo il pivot successivo:
+    Il primo pivot è \(a_{1,1} = 1\); eliminiamo gli elementi sotto di esso, poi cerchiamo il pivot successivo:
 
     \begin{align*}
     &\left(
@@ -408,7 +408,7 @@ title: "Operazioni sulle matrici"
 
 ??? soluzione "Soluzione"
 
-    Poiché \(a_{11} = 0\), iniziamo con uno scambio di righe:
+    Poiché \(a_{1,1} = 0\), iniziamo con uno scambio di righe:
 
     \begin{align*}
     &\left(

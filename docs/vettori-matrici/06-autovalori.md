@@ -230,11 +230,11 @@ title: "Autovalori e autovettori"
 
 !!! teorema "Osservazione 1: autovalori di matrici triangolari e diagonali"
 
-    Sia \( \boldsymbol Q \in \R^{n\times n} \) una matrice triangolare superiore, triangolare inferiore o diagonale. Allora gli autovalori di \( \boldsymbol Q \) sono i suoi elementi diagonali \( q_{11}, q_{22}, \dots, q_{nn} \).
+    Sia \( \boldsymbol Q \in \R^{n\times n} \) una matrice triangolare superiore, triangolare inferiore o diagonale. Allora gli autovalori di \( \boldsymbol Q \) sono i suoi elementi diagonali \( q_{1,1}, q_{2,2}, \dots, q_{nn} \).
 
 ??? dimostrazione "Dimostrazione (Dimostrazione)"
 
-    Se \( \boldsymbol Q \) è triangolare (o diagonale), allora anche \( \boldsymbol Q-\lambda\boldsymbol I \) è triangolare (o diagonale), con elementi diagonali \( q_{11}-\lambda, \dots, q_{nn}-\lambda \). Ricordiamo che il determinante di una matrice triangolare è il prodotto dei suoi elementi diagonali. Quindi
+    Se \( \boldsymbol Q \) è triangolare (o diagonale), allora anche \( \boldsymbol Q-\lambda\boldsymbol I \) è triangolare (o diagonale), con elementi diagonali \( q_{1,1}-\lambda, \dots, q_{nn}-\lambda \). Ricordiamo che il determinante di una matrice triangolare è il prodotto dei suoi elementi diagonali. Quindi
 
     $$
     \det(\boldsymbol Q-\lambda\boldsymbol I)=\prod_{i=1}^{n}(q_{ii}-\lambda),
@@ -290,7 +290,7 @@ title: "Autovalori e autovettori"
     Sia \( \boldsymbol Q \in \R^{n\times n} \) una matrice quadrata. La <strong>traccia</strong> di \( \boldsymbol Q \) è la somma dei suoi elementi diagonali:
 
     $$
-    \operatorname{tr}(\boldsymbol Q)=\sum_{i=1}^{n} q_{ii}=q_{11}+q_{22}+\dots+q_{nn}.
+    \operatorname{tr}(\boldsymbol Q)=\sum_{i=1}^{n} q_{ii}=q_{1,1}+q_{2,2}+\dots+q_{nn}.
     $$
 
 - Il polinomio caratteristico \( p(\lambda)=\det(\boldsymbol Q-\lambda\boldsymbol I) \) ha grado \( n \). Nei numeri complessi, un polinomio di grado \( n \) ha esattamente \( n \) radici \( \lambda_1,\lambda_2,\dots,\lambda_n \in \C \), purché ogni radice sia contata tante volte quanto la sua <strong>molteplicità</strong> (il numero di volte in cui il fattore \( (\lambda_i-\lambda) \) compare nella fattorizzazione). Quindi
@@ -315,7 +315,7 @@ title: "Autovalori e autovettori"
 
 ??? dimostrazione "Dimostrazione (Idea della dimostrazione)"
 
-    Per il determinante basta porre \( \lambda=0 \) in \( p(\lambda)=(\lambda_1-\lambda)\cdots(\lambda_n-\lambda) \): si ottiene \( \det(\boldsymbol Q)=p(0)=\lambda_1\,\lambda_2\cdots\lambda_n \). Per la traccia, confrontiamo i coefficienti di \( \lambda^{n-1} \): nel prodotto \( (\lambda_1-\lambda)\cdots(\lambda_n-\lambda) \) tale coefficiente è \( (-1)^{n-1}\sum_{i=1}^n\lambda_i \), mentre in \( \det(\boldsymbol Q-\lambda\boldsymbol I) \) la potenza \( \lambda^{n-1} \) proviene solo dal prodotto \( (q_{11}-\lambda)\cdots(q_{nn}-\lambda) \) degli elementi diagonali, e il suo coefficiente è \( (-1)^{n-1}\sum_{i=1}^n q_{ii} \). <span class="qed">□</span>
+    Per il determinante basta porre \( \lambda=0 \) in \( p(\lambda)=(\lambda_1-\lambda)\cdots(\lambda_n-\lambda) \): si ottiene \( \det(\boldsymbol Q)=p(0)=\lambda_1\,\lambda_2\cdots\lambda_n \). Per la traccia, confrontiamo i coefficienti di \( \lambda^{n-1} \): nel prodotto \( (\lambda_1-\lambda)\cdots(\lambda_n-\lambda) \) tale coefficiente è \( (-1)^{n-1}\sum_{i=1}^n\lambda_i \), mentre in \( \det(\boldsymbol Q-\lambda\boldsymbol I) \) la potenza \( \lambda^{n-1} \) proviene solo dal prodotto \( (q_{1,1}-\lambda)\cdots(q_{nn}-\lambda) \) degli elementi diagonali, e il suo coefficiente è \( (-1)^{n-1}\sum_{i=1}^n q_{ii} \). <span class="qed">□</span>
 
 <a id="box-texexpboxTraceDet-7"></a>
 
@@ -560,16 +560,16 @@ title: "Autovalori e autovettori"
         $$
         \Delta_k=\det
         \begin{pmatrix}
-        q_{11} & \cdots & q_{1k}\\
+        q_{1,1} & \cdots & q_{1k}\\
         \vdots & \ddots & \vdots\\
         q_{k1} & \cdots & q_{kk}
         \end{pmatrix},
         \qquad k=1,2,\dots,n.
         $$
 
-- Una matrice \( \boldsymbol Q\in\R^{n\times n} \) ha esattamente \( n \) minori principali di guida \( \Delta_1=q_{11},\ \Delta_2,\ \dots,\ \Delta_n=\det(\boldsymbol Q) \).
+- Una matrice \( \boldsymbol Q\in\R^{n\times n} \) ha esattamente \( n \) minori principali di guida \( \Delta_1=q_{1,1},\ \Delta_2,\ \dots,\ \Delta_n=\det(\boldsymbol Q) \).
 
-- Per \( n=3 \), i minori principali sono: di ordine 1, \( q_{11},q_{22},q_{33} \); di ordine 2, i determinanti delle sottomatrici con indici \( \{1,2\} \), \( \{1,3\} \), \( \{2,3\} \); di ordine 3, \( \det(\boldsymbol Q) \).
+- Per \( n=3 \), i minori principali sono: di ordine 1, \( q_{1,1},q_{2,2},q_{3,3} \); di ordine 2, i determinanti delle sottomatrici con indici \( \{1,2\} \), \( \{1,3\} \), \( \{2,3\} \); di ordine 3, \( \det(\boldsymbol Q) \).
 
 <a id="box-theoSylvester-11"></a>
 
@@ -682,7 +682,7 @@ title: "Autovalori e autovettori"
 
     Per stabilire se è semidefinita positiva controlliamo <strong>tutti</strong> i minori principali:
 
-    - ordine 1: \( q_{11}=1,\ q_{22}=2,\ q_{33}=1 \);
+    - ordine 1: \( q_{1,1}=1,\ q_{2,2}=2,\ q_{3,3}=1 \);
 
     - ordine 2: \( \det\begin{pmatrix}1 & 1\\ 1 & 2\end{pmatrix}=1,\ \ \det\begin{pmatrix}1 & 0\\ 0 & 1\end{pmatrix}=1,\ \ \det\begin{pmatrix}2 & 1\\ 1 & 1\end{pmatrix}=1 \);
 
@@ -718,7 +718,7 @@ title: "Autovalori e autovettori"
     \boldsymbol x' \boldsymbol Q \, \boldsymbol x=-1<0.
     $$
 
-    Il minore principale \( q_{22}=-1 \) (che non è di guida) lo rivela. In effetti, gli autovalori sono \( 0 \) e \( -1 \), e \( \boldsymbol Q \) è semidefinita negativa.
+    Il minore principale \( q_{2,2}=-1 \) (che non è di guida) lo rivela. In effetti, gli autovalori sono \( 0 \) e \( -1 \), e \( \boldsymbol Q \) è semidefinita negativa.
 
 !!! interattivo "Provalo nel laboratorio"
 

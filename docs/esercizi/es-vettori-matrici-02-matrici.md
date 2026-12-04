@@ -410,11 +410,11 @@ title: "Matrici"
 
 ??? soluzione "Soluzione"
 
-    1. - \(\boldsymbol M_1\): quadrata e simmetrica (\(m_{12}=m_{21}=2\)); non è né diagonale né triangolare.
+    1. - \(\boldsymbol M_1\): quadrata e simmetrica (\(m_{1,2}=m_{2,1}=2\)); non è né diagonale né triangolare.
 
         - \(\boldsymbol M_2\): quadrata e diagonale; quindi è anche simmetrica, triangolare superiore e triangolare inferiore.
 
-        - \(\boldsymbol M_3\): quadrata e triangolare inferiore (tutti gli elementi al di sopra della diagonale principale sono nulli); non è simmetrica (ad esempio \(m_{21}=5\neq 0=m_{12}\)).
+        - \(\boldsymbol M_3\): quadrata e triangolare inferiore (tutti gli elementi al di sopra della diagonale principale sono nulli); non è simmetrica (ad esempio \(m_{2,1}=5\neq 0=m_{1,2}\)).
 
         - \(\boldsymbol M_4\in\R^{2\times 3}\): non è quadrata, quindi nessuna delle altre proprietà si applica.
 
@@ -576,16 +576,16 @@ title: "Matrici"
 
 ??? soluzione "Soluzione"
 
-    La seconda colonna contiene due zeri, quindi sviluppiamo lungo di essa: contribuisce solo l'elemento \(a_{32}=4\),
+    La seconda colonna contiene due zeri, quindi sviluppiamo lungo di essa: contribuisce solo l'elemento \(a_{3,2}=4\),
 
     $$
-    \det(\boldsymbol A)=0\cdot C_{12}+0\cdot C_{22}+4\cdot C_{32}.
+    \det(\boldsymbol A)=0\cdot C_{1,2}+0\cdot C_{2,2}+4\cdot C_{3,2}.
     $$
 
     Il cofattore è
 
     $$
-    C_{32}=(-1)^{3+2}\det
+    C_{3,2}=(-1)^{3+2}\det
     \begin{pmatrix}
     2 & 1\\
     3 & -2
@@ -626,16 +626,16 @@ title: "Matrici"
 
 ??? soluzione "Soluzione"
 
-    La seconda riga ha un solo elemento non nullo, \(a_{23}=2\). Sviluppando lungo la seconda riga:
+    La seconda riga ha un solo elemento non nullo, \(a_{2,3}=2\). Sviluppando lungo la seconda riga:
 
     $$
-    \det(\boldsymbol A)=a_{23}\,C_{23}=2\cdot(-1)^{2+3}\det(\boldsymbol A_{23})=-2\det(\boldsymbol A_{23}),
+    \det(\boldsymbol A)=a_{2,3}\,C_{2,3}=2\cdot(-1)^{2+3}\det(\boldsymbol A_{2,3})=-2\det(\boldsymbol A_{2,3}),
     $$
 
-    dove \(\boldsymbol A_{23}\) si ottiene eliminando la riga \(2\) e la colonna \(3\):
+    dove \(\boldsymbol A_{2,3}\) si ottiene eliminando la riga \(2\) e la colonna \(3\):
 
     $$
-    \boldsymbol A_{23}=
+    \boldsymbol A_{2,3}=
     \begin{pmatrix}
     1 & 2 & 3\\
     4 & 1 & 2\\
@@ -643,10 +643,10 @@ title: "Matrici"
     \end{pmatrix}.
     $$
 
-    Sviluppiamo \(\det(\boldsymbol A_{23})\) lungo la sua terza riga, che contiene uno zero:
+    Sviluppiamo \(\det(\boldsymbol A_{2,3})\) lungo la sua terza riga, che contiene uno zero:
 
     \begin{align*}
-    \det(\boldsymbol A_{23})
+    \det(\boldsymbol A_{2,3})
     &=
     1\cdot(-1)^{3+1}\det\begin{pmatrix}2 & 3\\ 1 & 2\end{pmatrix}
     +0

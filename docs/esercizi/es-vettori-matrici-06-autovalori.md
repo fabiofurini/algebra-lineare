@@ -424,7 +424,7 @@ title: "Autovalori e autovettori"
 
         Sono tutti $\ge 0$: $\boldsymbol Q_a$ è <strong>semidefinita positiva</strong>. Infatti $\boldsymbol x'\boldsymbol Q_a\boldsymbol x=2(x_1-x_2)^2+x_3^2\ge 0$, e gli autovalori sono $0,1,4$.
 
-    - **b)** I minori principali di guida sono $\Delta_1=1$, $\Delta_2=1-1=0$, $\Delta_3=\det(\boldsymbol Q_b)=-1\cdot 0=0$: sono tutti $\ge 0$, ma questo <strong>non</strong> basta. Il minore principale di ordine 1 dato dall'elemento $q_{33}=-1$ è negativo, quindi $\boldsymbol Q_b$ <strong>non</strong> è semidefinita positiva: per $\boldsymbol x=(0,0,1)'$ si ha $\boldsymbol x'\boldsymbol Q_b\boldsymbol x=-1<0$. Poiché per $\boldsymbol x=(1,0,0)'$ si ha $\boldsymbol x'\boldsymbol Q_b\boldsymbol x=1>0$, la matrice è <strong>indefinita</strong> (i suoi autovalori sono $2,0,-1$).
+    - **b)** I minori principali di guida sono $\Delta_1=1$, $\Delta_2=1-1=0$, $\Delta_3=\det(\boldsymbol Q_b)=-1\cdot 0=0$: sono tutti $\ge 0$, ma questo <strong>non</strong> basta. Il minore principale di ordine 1 dato dall'elemento $q_{3,3}=-1$ è negativo, quindi $\boldsymbol Q_b$ <strong>non</strong> è semidefinita positiva: per $\boldsymbol x=(0,0,1)'$ si ha $\boldsymbol x'\boldsymbol Q_b\boldsymbol x=-1<0$. Poiché per $\boldsymbol x=(1,0,0)'$ si ha $\boldsymbol x'\boldsymbol Q_b\boldsymbol x=1>0$, la matrice è <strong>indefinita</strong> (i suoi autovalori sono $2,0,-1$).
 
 <a id="box-exe_eig_parametric-10"></a>
 

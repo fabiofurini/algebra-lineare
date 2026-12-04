@@ -18,7 +18,7 @@ title: "Fattorizzazione di matrici"
 
 ??? soluzione "Soluzione"
 
-    Il primo pivot è \(a_{11} = 4\) e il moltiplicatore è \(\ell_{21} = \frac{6}{4} = \frac{3}{2}\):
+    Il primo pivot è \(a_{1,1} = 4\) e il moltiplicatore è \(\ell_{2,1} = \frac{6}{4} = \frac{3}{2}\):
 
     \begin{align*}
     &\left(
@@ -82,7 +82,7 @@ title: "Fattorizzazione di matrici"
 
 ??? soluzione "Soluzione"
 
-    I moltiplicatori sono \(\ell_{21} = \frac{2}{1} = 2\), \(\ell_{31} = \frac{3}{1} = 3\) e, dopo il primo passo, \(\ell_{32} = \frac{2}{1} = 2\):
+    I moltiplicatori sono \(\ell_{2,1} = \frac{2}{1} = 2\), \(\ell_{3,1} = \frac{3}{1} = 3\) e, dopo il primo passo, \(\ell_{3,2} = \frac{2}{1} = 2\):
 
     \begin{align*}
     &\left(
@@ -180,7 +180,7 @@ title: "Fattorizzazione di matrici"
 
         Tutti i minori principali di testa sono non nulli, quindi la fattorizzazione LU esiste.
 
-    2. I moltiplicatori sono \(\ell_{21} = \frac{1}{2}\), \(\ell_{31} = \frac{-1}{2} = -\frac{1}{2}\) e, dopo il primo passo, \(\ell_{32} = \frac{9}{-3} = -3\):
+    2. I moltiplicatori sono \(\ell_{2,1} = \frac{1}{2}\), \(\ell_{3,1} = \frac{-1}{2} = -\frac{1}{2}\) e, dopo il primo passo, \(\ell_{3,2} = \frac{9}{-3} = -3\):
 
         \begin{align*}
         &\left(
@@ -231,7 +231,7 @@ title: "Fattorizzazione di matrici"
         \end{pmatrix}.
         $$
 
-        Infatti \(u_{11} = 2\), \(u_{22} = \frac{-6}{2} = -3\) e \(u_{33} = \frac{-108}{-6} = 18\). Verifica:
+        Infatti \(u_{1,1} = 2\), \(u_{2,2} = \frac{-6}{2} = -3\) e \(u_{3,3} = \frac{-108}{-6} = 18\). Verifica:
 
         $$
         \boldsymbol L\boldsymbol U=
@@ -270,7 +270,7 @@ title: "Fattorizzazione di matrici"
 
     Si ha \(\det(\boldsymbol A) = 1\cdot(4-1) - 2\cdot(2-0) + 0 = -1 \neq 0\), ma \(\det(\boldsymbol A_{[2]}) = 1\cdot 4 - 2\cdot 2 = 0\): la fattorizzazione LU senza scambi di righe non esiste.
 
-    Eliminazione di Gauss: \(\ell_{21} = 2\) e \(\ell_{31} = 0\) (l'elemento \(a_{31}\) è già nullo). A questo punto l'elemento in posizione \((2,2)\) è nullo e scambiamo le righe 2 e 3, scambiando anche i moltiplicatori (ora \(\ell_{21} = 0\), \(\ell_{31} = 2\)):
+    Eliminazione di Gauss: \(\ell_{2,1} = 2\) e \(\ell_{3,1} = 0\) (l'elemento \(a_{3,1}\) è già nullo). A questo punto l'elemento in posizione \((2,2)\) è nullo e scambiamo le righe 2 e 3, scambiando anche i moltiplicatori (ora \(\ell_{2,1} = 0\), \(\ell_{3,1} = 2\)):
 
     \begin{align*}
     &\left(
@@ -296,7 +296,7 @@ title: "Fattorizzazione di matrici"
     \right) \hspace{1em} \text{(} R_2 \leftrightarrow R_3 \text{)}
     \end{align*}
 
-    L'elemento al di sotto del secondo pivot è già nullo, quindi \(\ell_{32} = 0\). Quindi
+    L'elemento al di sotto del secondo pivot è già nullo, quindi \(\ell_{3,2} = 0\). Quindi
 
     $$
     \boldsymbol P=
@@ -359,7 +359,7 @@ title: "Fattorizzazione di matrici"
 
 ??? soluzione "Soluzione"
 
-    Poiché \(a_{11} = 0\), scambiamo le righe 1 e 2 (non è stato ancora calcolato alcun moltiplicatore). Allora \(\ell_{21} = \frac{0}{2} = 0\), \(\ell_{31} = \frac{4}{2} = 2\) e, dopo il primo passo, \(\ell_{32} = \frac{3}{1} = 3\):
+    Poiché \(a_{1,1} = 0\), scambiamo le righe 1 e 2 (non è stato ancora calcolato alcun moltiplicatore). Allora \(\ell_{2,1} = \frac{0}{2} = 0\), \(\ell_{3,1} = \frac{4}{2} = 2\) e, dopo il primo passo, \(\ell_{3,2} = \frac{3}{1} = 3\):
 
     \begin{align*}
     &\left(
@@ -457,7 +457,7 @@ title: "Fattorizzazione di matrici"
 
 ??? soluzione "Soluzione"
 
-    I moltiplicatori sono \(\ell_{21} = \frac{6}{3} = 2\) e \(\ell_{31} = \frac{3}{3} = 1\):
+    I moltiplicatori sono \(\ell_{2,1} = \frac{6}{3} = 2\) e \(\ell_{3,1} = \frac{3}{3} = 1\):
 
     \begin{align*}
     &\left(
@@ -483,7 +483,7 @@ title: "Fattorizzazione di matrici"
     \right) \hspace{1em} \text{(} R_3 \leftarrow R_3 - R_1 \text{)}
     \end{align*}
 
-    L'elemento in posizione \((3,2)\) è già nullo, quindi \(\ell_{32} = 0\) e
+    L'elemento in posizione \((3,2)\) è già nullo, quindi \(\ell_{3,2} = 0\) e
 
     $$
     \boldsymbol L=
@@ -540,7 +540,7 @@ title: "Fattorizzazione di matrici"
         \det(\boldsymbol A_{[3]}) = 1\cdot(k-1) - 1\cdot(1-0) + 0 = k-2.
         $$
 
-        Sono tutti non nulli se e solo se \(k\neq 1\) e \(k\neq 2\). Per tali valori, \(\ell_{21} = 1\), \(\ell_{31} = 0\) e \(\ell_{32} = \frac{1}{k-1}\):
+        Sono tutti non nulli se e solo se \(k\neq 1\) e \(k\neq 2\). Per tali valori, \(\ell_{2,1} = 1\), \(\ell_{3,1} = 0\) e \(\ell_{3,2} = \frac{1}{k-1}\):
 
         \begin{align*}
         &\left(
@@ -577,9 +577,9 @@ title: "Fattorizzazione di matrici"
         \end{pmatrix},
         $$
 
-        e infatti \(u_{11}u_{22}u_{33} = k-2 = \det(\boldsymbol A(k))\). Per \(k=2\) la matrice è singolare.
+        e infatti \(u_{1,1}u_{2,2}u_{3,3} = k-2 = \det(\boldsymbol A(k))\). Per \(k=2\) la matrice è singolare.
 
-    2. Per \(k=1\) si ha \(\det(\boldsymbol A(1)) = -1 \neq 0\) ma \(\det(\boldsymbol A_{[2]}) = 0\). Dopo \(R_2 \leftarrow R_2 - R_1\) (\(\ell_{21} = 1\), \(\ell_{31} = 0\)) l'elemento in posizione \((2,2)\) è nullo, quindi scambiamo le righe 2 e 3 insieme ai rispettivi moltiplicatori (ora \(\ell_{21} = 0\), \(\ell_{31} = 1\)):
+    2. Per \(k=1\) si ha \(\det(\boldsymbol A(1)) = -1 \neq 0\) ma \(\det(\boldsymbol A_{[2]}) = 0\). Dopo \(R_2 \leftarrow R_2 - R_1\) (\(\ell_{2,1} = 1\), \(\ell_{3,1} = 0\)) l'elemento in posizione \((2,2)\) è nullo, quindi scambiamo le righe 2 e 3 insieme ai rispettivi moltiplicatori (ora \(\ell_{2,1} = 0\), \(\ell_{3,1} = 1\)):
 
         \begin{align*}
         &\left(
@@ -605,7 +605,7 @@ title: "Fattorizzazione di matrici"
         \right) \hspace{1em} \text{(} R_2 \leftrightarrow R_3 \text{)}
         \end{align*}
 
-        Allora \(\ell_{32} = 0\) e
+        Allora \(\ell_{3,2} = 0\) e
 
         $$
         \boldsymbol P=

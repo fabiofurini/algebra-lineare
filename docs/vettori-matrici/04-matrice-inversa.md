@@ -309,7 +309,7 @@ title: "Inversione di matrici"
     \end{pmatrix}.
     $$
 
-    Calcoliamo la matrice inversa \(\boldsymbol A^{-1}\) con il metodo di Gauss–Jordan. Poiché \(a_{11}=0\), iniziamo con uno scambio di righe.
+    Calcoliamo la matrice inversa \(\boldsymbol A^{-1}\) con il metodo di Gauss–Jordan. Poiché \(a_{1,1}=0\), iniziamo con uno scambio di righe.
 
     \begin{align*}
     &\left(
@@ -530,7 +530,7 @@ title: "Inversione di matrici"
 
 ??? dimostrazione "Dimostrazione"
 
-    Le matrici minori di \(\boldsymbol A\) sono \(1\times 1\), quindi i cofattori sono \(C_{11} = d\), \(C_{12} = -c\), \(C_{21} = -b\), \(C_{22} = a\). Quindi
+    Le matrici minori di \(\boldsymbol A\) sono \(1\times 1\), quindi i cofattori sono \(C_{1,1} = d\), \(C_{1,2} = -c\), \(C_{2,1} = -b\), \(C_{2,2} = a\). Quindi
 
     $$
     \boldsymbol C =
@@ -607,15 +607,15 @@ title: "Inversione di matrici"
     I cofattori sono:
 
     \begin{align*}
-    C_{11} &= +\det\begin{pmatrix} 1 & 1\\ 0 & 1\end{pmatrix} = 1, &
-    C_{12} &= -\det\begin{pmatrix} 0 & 1\\ 2 & 1\end{pmatrix} = 2, &
-    C_{13} &= +\det\begin{pmatrix} 0 & 1\\ 2 & 0\end{pmatrix} = -2,\\[1ex]
-    C_{21} &= -\det\begin{pmatrix} 2 & 0\\ 0 & 1\end{pmatrix} = -2, &
-    C_{22} &= +\det\begin{pmatrix} 1 & 0\\ 2 & 1\end{pmatrix} = 1, &
-    C_{23} &= -\det\begin{pmatrix} 1 & 2\\ 2 & 0\end{pmatrix} = 4,\\[1ex]
-    C_{31} &= +\det\begin{pmatrix} 2 & 0\\ 1 & 1\end{pmatrix} = 2, &
-    C_{32} &= -\det\begin{pmatrix} 1 & 0\\ 0 & 1\end{pmatrix} = -1, &
-    C_{33} &= +\det\begin{pmatrix} 1 & 2\\ 0 & 1\end{pmatrix} = 1.
+    C_{1,1} &= +\det\begin{pmatrix} 1 & 1\\ 0 & 1\end{pmatrix} = 1, &
+    C_{1,2} &= -\det\begin{pmatrix} 0 & 1\\ 2 & 1\end{pmatrix} = 2, &
+    C_{1,3} &= +\det\begin{pmatrix} 0 & 1\\ 2 & 0\end{pmatrix} = -2,\\[1ex]
+    C_{2,1} &= -\det\begin{pmatrix} 2 & 0\\ 0 & 1\end{pmatrix} = -2, &
+    C_{2,2} &= +\det\begin{pmatrix} 1 & 0\\ 2 & 1\end{pmatrix} = 1, &
+    C_{2,3} &= -\det\begin{pmatrix} 1 & 2\\ 2 & 0\end{pmatrix} = 4,\\[1ex]
+    C_{3,1} &= +\det\begin{pmatrix} 2 & 0\\ 1 & 1\end{pmatrix} = 2, &
+    C_{3,2} &= -\det\begin{pmatrix} 1 & 0\\ 0 & 1\end{pmatrix} = -1, &
+    C_{3,3} &= +\det\begin{pmatrix} 1 & 2\\ 0 & 1\end{pmatrix} = 1.
     \end{align*}
 
     Quindi

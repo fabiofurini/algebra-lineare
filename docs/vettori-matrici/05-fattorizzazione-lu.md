@@ -89,12 +89,12 @@ title: "Fattorizzazione di matrici"
     \end{pmatrix}.
     $$
 
-    <strong>Passo 1:</strong> Eliminiamo gli elementi al di sotto del primo pivot \(a_{11} = 2\).
+    <strong>Passo 1:</strong> Eliminiamo gli elementi al di sotto del primo pivot \(a_{1,1} = 2\).
 
-    Dobbiamo eliminare \(a_{21} = 4\). Il moltiplicatore è:
+    Dobbiamo eliminare \(a_{2,1} = 4\). Il moltiplicatore è:
 
     $$
-    \ell_{21} = \frac{a_{21}}{a_{11}} = \frac{4}{2} = 2.
+    \ell_{2,1} = \frac{a_{2,1}}{a_{1,1}} = \frac{4}{2} = 2.
     $$
 
     Eseguiamo \(R_2 \leftarrow R_2 - 2R_1\):
@@ -107,10 +107,10 @@ title: "Fattorizzazione di matrici"
     \end{pmatrix}.
     $$
 
-    Dobbiamo eliminare \(a_{31} = -2\). Il moltiplicatore è:
+    Dobbiamo eliminare \(a_{3,1} = -2\). Il moltiplicatore è:
 
     $$
-    \ell_{31} = \frac{a_{31}}{a_{11}} = \frac{-2}{2} = -1.
+    \ell_{3,1} = \frac{a_{3,1}}{a_{1,1}} = \frac{-2}{2} = -1.
     $$
 
     Eseguiamo \(R_3 \leftarrow R_3 - (-1)R_1 = R_3 + R_1\):
@@ -128,7 +128,7 @@ title: "Fattorizzazione di matrici"
     Dobbiamo eliminare l'elemento in posizione \((3,2)\), che attualmente vale 8. Il moltiplicatore è:
 
     $$
-    \ell_{32} = \frac{8}{-8} = -1.
+    \ell_{3,2} = \frac{8}{-8} = -1.
     $$
 
     Eseguiamo \(R_3 \leftarrow R_3 - (-1)R_2 = R_3 + R_2\):
@@ -154,8 +154,8 @@ title: "Fattorizzazione di matrici"
     \boldsymbol L = 
     \begin{pmatrix}
     1 & 0 & 0\\
-    \ell_{21} & 1 & 0\\
-    \ell_{31} & \ell_{32} & 1
+    \ell_{2,1} & 1 & 0\\
+    \ell_{3,1} & \ell_{3,2} & 1
     \end{pmatrix}
     =
     \begin{pmatrix}
@@ -216,22 +216,22 @@ title: "Fattorizzazione di matrici"
     In tal caso, l'eliminazione di Gauss non richiede mai uno scambio di righe e i pivot sono
 
     $$
-    u_{11} = \det(\boldsymbol A_{[1]}), \qquad u_{kk} = \frac{\det(\boldsymbol A_{[k]})}{\det(\boldsymbol A_{[k-1]})}, \quad k\in\{2,\dots,n\}.
+    u_{1,1} = \det(\boldsymbol A_{[1]}), \qquad u_{kk} = \frac{\det(\boldsymbol A_{[k]})}{\det(\boldsymbol A_{[k-1]})}, \quad k\in\{2,\dots,n\}.
     $$
 
 ??? dimostrazione "Dimostrazione"
 
-    (\(\Leftarrow\)) Eseguiamo l'eliminazione di Gauss senza scambi di righe. Un'operazione \(R_i \leftarrow R_i - \ell_{ij}R_j\) con \(j<i\) non modifica alcun minore principale di testa: se \(k \ge i\), essa agisce su \(\boldsymbol A_{[k]}\) come la somma a una riga di un multiplo di un'altra riga; se \(k < i\), non modifica \(\boldsymbol A_{[k]}\). Supponiamo di aver eseguito i primi \(k-1\) passi. Allora la sottomatrice principale di testa di ordine \(k\) della matrice corrente è triangolare superiore con elementi diagonali \(u_{11},\dots,u_{kk}\), quindi
+    (\(\Leftarrow\)) Eseguiamo l'eliminazione di Gauss senza scambi di righe. Un'operazione \(R_i \leftarrow R_i - \ell_{ij}R_j\) con \(j<i\) non modifica alcun minore principale di testa: se \(k \ge i\), essa agisce su \(\boldsymbol A_{[k]}\) come la somma a una riga di un multiplo di un'altra riga; se \(k < i\), non modifica \(\boldsymbol A_{[k]}\). Supponiamo di aver eseguito i primi \(k-1\) passi. Allora la sottomatrice principale di testa di ordine \(k\) della matrice corrente è triangolare superiore con elementi diagonali \(u_{1,1},\dots,u_{kk}\), quindi
 
     $$
-    \det(\boldsymbol A_{[k]}) = u_{11}\,u_{22}\cdots u_{kk}.
+    \det(\boldsymbol A_{[k]}) = u_{1,1}\,u_{2,2}\cdots u_{kk}.
     $$
 
     Poiché \(\det(\boldsymbol A_{[k]})\neq 0\), il pivot \(u_{kk} = \det(\boldsymbol A_{[k]})/\det(\boldsymbol A_{[k-1]})\) è non nullo e il passo \(k\) può essere eseguito senza scambi di righe.
 
-    (\(\Rightarrow\)) Se \(\boldsymbol A = \boldsymbol L\boldsymbol U\), poiché \(\boldsymbol L\) è triangolare inferiore e \(\boldsymbol U\) è triangolare superiore, le prime \(k\) righe e colonne del prodotto coinvolgono soltanto le prime \(k\) righe e colonne dei fattori: \(\boldsymbol A_{[k]} = \boldsymbol L_{[k]}\boldsymbol U_{[k]}\). Quindi \(\det(\boldsymbol A_{[k]}) = 1\cdot u_{11}\cdots u_{kk}\). Poiché \(\det(\boldsymbol A) = u_{11}\cdots u_{nn} \neq 0\), tutti gli \(u_{ii}\) sono non nulli, e lo sono quindi anche tutti i minori principali di testa. <span class="qed">□</span>
+    (\(\Rightarrow\)) Se \(\boldsymbol A = \boldsymbol L\boldsymbol U\), poiché \(\boldsymbol L\) è triangolare inferiore e \(\boldsymbol U\) è triangolare superiore, le prime \(k\) righe e colonne del prodotto coinvolgono soltanto le prime \(k\) righe e colonne dei fattori: \(\boldsymbol A_{[k]} = \boldsymbol L_{[k]}\boldsymbol U_{[k]}\). Quindi \(\det(\boldsymbol A_{[k]}) = 1\cdot u_{1,1}\cdots u_{kk}\). Poiché \(\det(\boldsymbol A) = u_{1,1}\cdots u_{nn} \neq 0\), tutti gli \(u_{ii}\) sono non nulli, e lo sono quindi anche tutti i minori principali di testa. <span class="qed">□</span>
 
-- Per la matrice dell'Esempio [Esempio 1](#box-ex_lu-3x3-1) si ha \(\det(\boldsymbol A_{[1]}) = 2\), \(\det(\boldsymbol A_{[2]}) = 2\cdot(-6) - 1\cdot 4 = -16\) e \(\det(\boldsymbol A_{[3]}) = \det(\boldsymbol A) = -16\), da cui si ottengono i pivot \(u_{11} = 2\), \(u_{22} = -16/2 = -8\) e \(u_{33} = -16/(-16) = 1\).
+- Per la matrice dell'Esempio [Esempio 1](#box-ex_lu-3x3-1) si ha \(\det(\boldsymbol A_{[1]}) = 2\), \(\det(\boldsymbol A_{[2]}) = 2\cdot(-6) - 1\cdot 4 = -16\) e \(\det(\boldsymbol A_{[3]}) = \det(\boldsymbol A) = -16\), da cui si ottengono i pivot \(u_{1,1} = 2\), \(u_{2,2} = -16/2 = -8\) e \(u_{3,3} = -16/(-16) = 1\).
 
 - Se qualche minore principale di testa è nullo, è necessario uno scambio di righe e occorre calcolare una fattorizzazione PLU (con \(\boldsymbol P\neq\boldsymbol I\)). Questo accade negli esempi seguenti.
 
@@ -249,7 +249,7 @@ title: "Fattorizzazione di matrici"
     \end{pmatrix}.
     $$
 
-    Poiché \(a_{11} = 0\), non possiamo usarlo come pivot. Dobbiamo scambiare le righe 1 e 2.
+    Poiché \(a_{1,1} = 0\), non possiamo usarlo come pivot. Dobbiamo scambiare le righe 1 e 2.
 
     Sia
 
@@ -324,7 +324,7 @@ title: "Fattorizzazione di matrici"
 
     Si noti che \(\det(\boldsymbol A_{[2]}) = 2\cdot 2 - 1\cdot 4 = 0\): sarà necessario uno scambio di righe.
 
-    <strong>Passo 1:</strong> Eliminiamo gli elementi al di sotto del primo pivot \(a_{11} = 2\). I moltiplicatori sono \(\ell_{21} = \frac{4}{2} = 2\) e \(\ell_{31} = \frac{-2}{2} = -1\):
+    <strong>Passo 1:</strong> Eliminiamo gli elementi al di sotto del primo pivot \(a_{1,1} = 2\). I moltiplicatori sono \(\ell_{2,1} = \frac{4}{2} = 2\) e \(\ell_{3,1} = \frac{-2}{2} = -1\):
 
     \begin{align*}
     &\left(
@@ -355,7 +355,7 @@ title: "Fattorizzazione di matrici"
     \right) \hspace{1em} \text{(} R_2 \leftrightarrow R_3 \text{)}
     \end{align*}
 
-    Si scambiano anche i moltiplicatori già calcolati per le righe 2 e 3: ora \(\ell_{21} = -1\) e \(\ell_{31} = 2\). L'elemento al di sotto del nuovo pivot \(4\) è già nullo, quindi \(\ell_{32} = 0\), e l'eliminazione è completa:
+    Si scambiano anche i moltiplicatori già calcolati per le righe 2 e 3: ora \(\ell_{2,1} = -1\) e \(\ell_{3,1} = 2\). L'elemento al di sotto del nuovo pivot \(4\) è già nullo, quindi \(\ell_{3,2} = 0\), e l'eliminazione è completa:
 
     $$
     \boldsymbol U=
@@ -434,7 +434,7 @@ title: "Fattorizzazione di matrici"
     = \boldsymbol P\boldsymbol A.
     \end{align*}
 
-- Senza scambiare i moltiplicatori al Passo 2 otterremmo la matrice errata \(\widetilde{\boldsymbol L}\) con \(\tilde\ell_{21}=2\) e \(\tilde\ell_{31}=-1\), e \(\widetilde{\boldsymbol L}\boldsymbol U \neq \boldsymbol P\boldsymbol A\) (la sua seconda riga sarebbe \((4,\,6,\,4)\)).
+- Senza scambiare i moltiplicatori al Passo 2 otterremmo la matrice errata \(\widetilde{\boldsymbol L}\) con \(\tilde\ell_{2,1}=2\) e \(\tilde\ell_{3,1}=-1\), e \(\widetilde{\boldsymbol L}\boldsymbol U \neq \boldsymbol P\boldsymbol A\) (la sua seconda riga sarebbe \((4,\,6,\,4)\)).
 
 !!! interattivo "Provalo nel laboratorio"
 
